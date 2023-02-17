@@ -14,6 +14,6 @@ TBotSetPlayerModel will set the player model of specified bot. If no player mode
 
 Lets change your bots player model to Alyx. Open the developer console and enter TBotSetPlayerModel “botname” alyx. Here is an example: TBotSetPlayerModel Bot alyx 
 
-If you did this correctly your bot should of swapped its player model to Alyx. If you haven’t noticed already the I put alyx lowercase. That is the model’s simple name. My addon will convert the simple name into a model path and apply it on the bot. Most of the time the player model selector should give you the simple name when hovering your mouse over the model. If it doesn’t work contact the owner of the addon for the simple name of the model.
+If you did this correctly your bot should of swapped its player model to Alyx. If you haven’t noticed already that I put in alyx lowercase. That is the model’s simple name. My addon will convert the simple name into a model path and apply it on the bot. Most of the time the player model selector should give you the simple name when hovering your mouse over a model. If it doesn’t work contact the owner of the addon for the simple name of the model.
 
 That’s all folks. There will be other pages explaining the other console commands, but until then enjoy your bot.
