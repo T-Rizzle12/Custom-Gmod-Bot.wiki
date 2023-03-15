@@ -42,6 +42,9 @@ Welcome to the console command page. Here you will find every command for this a
 # TBotSetHealThreshold
 - <code>TBotSetHealThreshold</code> <code>targetbot</code>  <code>healthreshold</code>  
   - TBotSetRifle Bot 100
+# TBotSetCombatHealThreshold
+- <code>TBotSetCombatHealThreshold</code> <code>targetbot</code>  <code>combathealthreshold</code>  
+  - TBotSetRifle Bot 25
 # TBotSetPlayerModel
 - <code>TBotSetPlayerModel</code> <code>targetbot</code>  <code>playermodel</code>  
   - TBotSetRifle Bot alyx
