@@ -11,7 +11,7 @@ After you finish creating the mesh you can use it immediately, “unless you mad
 # Explanation of the Navmesh
 Make sure that nav_edit is set to 1. You can tell it’s on if a white cursor appears where you character is looking at or if you see the nav_areas. There are a few things you should know. There are two types of connections one way, “dark blue lines,” and bi-directional, “light blue lines”. The names are self explanatory and they tells the bots what direction they can travel between each areas. 
 
-There are also green and pink lines, these are hiding and sniper spots. Green lines are hiding spots and tell bots this a great area to hide in, “the green lines also show exposed hiding spots that bots rarely use.” The Pink lines are sniper spots and tell the bots great spots to sit at and look for possible targets if they have a sniper rifle.
+There are also green and pink lines, these are hiding and sniper spots. Green lines are hiding spots and tell bots this a great area to hide in, “the green lines also show exposed hiding spots that bots rarely use.” The Pink lines are exposed hiding spots and tell the bots where should not hide.
 
 There are also nav attributes. You can tell what attribute is applied to an area by looking at the shape on the area, “it should also be labeled with the attribute as well.” Some bots will take certain attributes into account when pathfinding. So you can use them to control some bots pathfinding.
 
