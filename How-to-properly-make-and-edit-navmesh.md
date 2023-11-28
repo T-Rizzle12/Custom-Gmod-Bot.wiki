@@ -1,15 +1,16 @@
-# TODO: This page is a WIP, you can help create this guide in issue 32
+# How to properly make and edit navmesh (WIP)
 
 # Getting Started
 There are three ways to create a navmesh.
-1. You hand make the mesh, this is the slowest, but most well made kind of navmesh.
-2. You can generate the navmesh using sv_cheats 1 then nav_generate into the console, this is faster and more efficient, but tends to make mistakes and very rarely can miss certain areas. If nav_generate misses an area go to said area look at it, enter nav_mark_walkable then enter nav_generate_incremental into the console. This will tell the navmesh generator to fill in the missing areas without deleting areas that have already been created.
-3. You incrementally generate the mesh, this is faster than hand making the mesh, but slower than nav_generate. This method is better for computers that tend to crash when using nav_generate. To incrementally generate the mesh find an area without any nav areas, look at it and enter nav_mark_walkable then enter nav_generate_incremental into the console. Keep doing this until the entire map has navmesh.
+* You hand make the mesh, this is the slowest, but most well made kind of navmesh.
+* You can generate the navmesh using <code>sv_cheats 1</code> then <code>nav_generate</code> into the console, this is faster and more efficient, but tends to make mistakes and very rarely can miss certain areas.
+  * If <code>nav_generate</code> misses an area go to said area look at it, enter <code>nav_mark_walkable</code> then enter <code>nav_generate_incremental</code> into the console. This will tell the navmesh generator to fill in the missing areas without deleting areas that have already been created.
+* You incrementally generate the mesh, this is faster than hand making the mesh, but slower than <code>nav_generate</code>. This method is better for computers that tend to crash when using <code>nav_generate</code>. To incrementally generate the mesh find an area without any nav areas, look at it and enter <code>nav_mark_walkable</code> then enter <code>nav_generate_incremental</code> into the console. Keep doing this until the entire map has navmesh.
 
 After you finish creating the mesh you can use it immediately, “unless you made the mesh by hand then you need to run nav_analyze first,” but most of the time the mesh will have errors in it. The rest of this guide will show and explain how to recognize these errors and how to fix them. This guide will also show you how to use navmesh attributes to make most bots run more efficiently and control most bots behavior and pathfinding.
 
 # Explanation of the Navmesh
-Make sure that nav_edit is set to 1. You can tell it’s on if a white cursor appears where you character is looking at or if you see the nav_areas. There are a few things you should know. There are two types of connections one way, “dark blue lines,” and bi-directional, “light blue lines”. The names are self explanatory and they tells the bots what direction they can travel between each areas. 
+Make sure that <code>nav_edit</code> is set to 1. You can tell it’s on if a white cursor appears where you character is looking at or if you see the nav_areas. There are a few things you should know. There are two types of connections: one way, “dark blue lines,” and bi-directional, “light blue lines”. The names are self explanatory and they tells the bots what direction they can travel between each areas. 
 
 There are also green and pink lines, these are hiding and sniper spots. Green lines are hiding spots and tell bots this a great area to hide in, “the green lines also show exposed hiding spots that bots rarely use.” The Pink lines are exposed hiding spots and tell the bots where should not hide.
 
