@@ -29,7 +29,7 @@ Welcome to the console command page. Here you will find every command for this a
   - TBotSetGrenade Bot weapon_frag
 # TBotSetSniper
 - <code>TBotSetSniper</code> <code>targetbot</code>  <code>sniper</code> <code>1 or 0</code> 
-  - TBotSetRifle Bot weapon_crossbow 1
+  - TBotSetSniper Bot weapon_crossbow 1
 # TBotSetMeleeDist
 - <code>TBotSetMeleeDist</code> <code>targetbot</code>  <code>meleedist</code>  
   - TBotSetMeleeDist Bot 80
