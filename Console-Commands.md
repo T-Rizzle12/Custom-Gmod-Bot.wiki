@@ -50,7 +50,7 @@ Welcome to the console command page. Here you will find every command for this a
   - TBotSetCombatHealThreshold Bot 25
 # TBotSetPlayerModel
 - <code>TBotSetPlayerModel</code> <code>targetbot</code>  <code>playermodel</code>  
-  - TBotSetRifle Bot alyx
+  - TBotSetPlayerModel Bot alyx
 # TBotSpawnWithPreferredWeapons
 - <code>TBotSpawnWithPreferredWeapons</code> <code>targetbot</code>  <code>1 or 0</code>  
   - TBotSpawnWithPreferredWeapons Bot 1
