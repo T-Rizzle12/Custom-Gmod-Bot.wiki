@@ -6,6 +6,12 @@ Welcome to the console command page. Here you will find every command for this a
 # TRizzleCreateBot
 - <code>TRizzleCreateBot</code> <code>botname</code> <code>followdist</code> <code>dangerdist</code> <code>meleedist</code> <code>pistoldist</code> <code>shotgundist</code> <code>rifledist</code> <code>healthreshold</code> <code>combathealthreshold</code> <code>playermodel</code> <code>spawnwithpreferredweapons</code>
   - TRizzleCreateBot Bot 200 300 80 1300 300 900 100 25 alyx 1
+# TRizzleBotCreateMenu
+- <code>TRizzleBotCreateMenu</code>
+  - Opens a derma menu that assists with creating a TRizzleBot.
+# TRizzleBotRegisterWeaponMenu
+- <code>TRizzleBotRegisterWeaponMenu</code>
+  - Opens a derma menu that assists with registering a weapon.
 # TBotSetFollowDist
 - <code>TBotSetFollowDist</code> <code>targetbot</code> <code>followdist</code> 
   -  TBotSetFollowDist Bot 200
