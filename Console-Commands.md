@@ -33,7 +33,7 @@ Welcome to the console command page. Here you will find every command for this a
 # TBotSetMeleeDist
 - <code>TBotSetMeleeDist</code> <code>targetbot</code>  <code>meleedist</code>  
   - TBotSetMeleeDist Bot 80
-# TBotSetPistol
+# TBotSetPistolDist
 - <code>TBotSetPistolDist</code> <code>targetbot</code>  <code>pistoldist</code>  
   - TBotSetPistolDist Bot 1300
 # TBotSetShotgunDist
