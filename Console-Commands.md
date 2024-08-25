@@ -19,8 +19,8 @@ Welcome to the console command page. Here you will find every command for this a
 - <code>TBotSetDangerDist</code> <code>targetbot</code> <code>dangerdist</code> 
   - TBotSetDangerDist Bot 300
 # TBotRegisterWeapon
-- <code>TBotRegisterWeapon</code> <code>targetbot</code>  <code>weapon</code> <code>weaponType</code> <code>hasScope</code> <code>hasSecondaryAttack</code> <code>SecondaryAttackCooldown</code> <code>maxStoredAmmo</code>
-  - TBotRegisterWeapon Bot weapon_crossbow Sniper true false 30.0 12
+- <code>TBotRegisterWeapon</code> <code>targetbot</code>  <code>weapon</code> <code>weaponType</code> <code>hasScope</code> <code>hasSecondaryAttack</code> <code>SecondaryAttackCooldown</code> <code>maxStoredAmmo</code> <code>ignoreAutomaticRange</code> <code>reloadsSingly</code>
+  - TBotRegisterWeapon Bot weapon_crossbow Sniper true false 30.0 12 false false
 # TBotAddPreferredWeapon
 - <code>TBotAddPreferredWeapon</code> <code>targetbot</code> <code>weapon</code>
   - TBotAddPreferredWeapon Bot weapon_crossbow
