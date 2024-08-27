@@ -5,7 +5,7 @@ Example: `botname` use
 
 Example2: Bot use
 
-# TODO: Add Chat command descriptions
+Example3: Father Grigori use
 
 # Follow
 Tells the bot to follow the player again
