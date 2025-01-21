@@ -42,4 +42,5 @@ All you have to do is use the RegisterTBotWeapon function to register the weapon
 * MaxStoredAmmo = [Number] -- This is optional
 * IgnoreAutomaticRange = [bool] -- This is optional
 * ReloadsSingly = [bool] -- This is optional. The bot will assume true for shotguns and false for everything else.
+
 Once your lua file loads your weapon should be registered. I recommend putting this a hook with the event name set as TRizzleBotInitialized. TRizzleBotInitialized is called once this addon is completely initialized and will guarantee that you can register the weapons. 
